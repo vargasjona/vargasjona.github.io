@@ -1,18 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Button } from "@heroui/button";
 import { motion } from "framer-motion";
-import {
-  Github,
-  Linkedin,
-  Mail,
-  ExternalLink,
-  Code,
-  Brain,
-  GraduationCap,
-  Quote,
-} from "lucide-react";
+import { Code, Brain, GraduationCap } from "lucide-react";
 
 export const Expertise = () => {
   const [count, setCount] = useState(0);

@@ -3,12 +3,12 @@ import { Metadata, Viewport } from "next";
 import Script from "next/script";
 import clsx from "clsx";
 
-import { Providers } from "./providers";
-
 import { siteConfig } from "@/config/site";
 import { fontSans } from "@/config/fonts";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+
+import { Providers } from "./providers";
 
 export const metadata: Metadata = {
   title: {
@@ -48,13 +48,13 @@ export default function RootLayout({
       <body
         className={clsx(
           "min-h-screen bg-background font-sans antialiased",
-          fontSans.variable
+          fontSans.variable,
         )}
       >
         <Providers themeProps={{ attribute: "class", defaultTheme: "dark" }}>
           <div className="relative flex flex-col h-screen">
             <Navbar />
-            <main className="w-full pt-16 flex-grow">{children}</main>
+            <main className="w-full pt-16 grow">{children}</main>
             <Footer />
           </div>
         </Providers>

@@ -15,7 +15,7 @@ export const About = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
           viewport={{ once: true }}
-          className="bg-gradient-to-r from-[#141E30] to-[#243B55] p-10 rounded-2xl shadow-lg backdrop-blur-md bg-opacity-80 border-[#42A5E0] border-2"
+          className="bg-linear-to-r from-[#141E30] to-[#243B55] p-10 rounded-2xl shadow-lg backdrop-blur-md border-[#42A5E0] border-2"
         >
           {/* Header */}
           <h2 className="text-4xl font-bold mb-6 gradient-text text-center">
@@ -80,7 +80,7 @@ export const About = () => {
                   whileInView={{ width: `${skill.value}%` }}
                   transition={{ duration: 1.5, ease: "easeInOut" }}
                 >
-                  <div className="h-full bg-[#42A5E0] rounded-lg"></div>
+                  <div className="h-full bg-[#42A5E0] rounded-lg" />
                 </motion.div>
               </div>
             ))}

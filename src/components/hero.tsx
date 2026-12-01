@@ -16,6 +16,7 @@ export const Hero = () => {
     };
 
     window.addEventListener("scroll", handleScroll);
+
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -79,8 +80,8 @@ export const Hero = () => {
             className="mx-auto w-56 h-56 rounded-full shadow-lg"
           />
           <Button
-            className="relative bg-gradient-to-tr from-[#141E30] to-[#243B55] text-white shadow-lg mt-20 
-             backdrop-blur-md bg-opacity-80 border-[#42A5E0] border-2 
+            className="relative bg-linear-to-tr from-[#141E30] to-[#243B55] text-white shadow-lg mt-20 
+             backdrop-blur-md border-[#42A5E0] border-2 
              transition-all duration-300 ease-in-out 
              hover:scale-105 hover:border-[#66D9EF] 
              hover:shadow-[0_0_15px_#42A5E0]"

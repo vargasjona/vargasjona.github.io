@@ -1,10 +1,10 @@
+import { Mail, BriefcaseBusiness } from "lucide-react";
+
 import {
-  Github,
-  Linkedin,
-  Instagram,
-  Mail,
-  BriefcaseBusiness,
-} from "lucide-react";
+  GithubBrandIcon,
+  InstagramBrandIcon,
+  LinkedinBrandIcon,
+} from "@/components/brand-icons";
 
 export type SiteConfig = typeof siteConfig;
 
@@ -115,22 +115,22 @@ export const siteConfig = {
   social: [
     {
       name: "GitHub",
-      icon: Github,
+      icon: GithubBrandIcon,
       href: "https://github.com/vargasjona",
     },
     {
       name: "Linkedin",
-      icon: Linkedin,
+      icon: LinkedinBrandIcon,
       href: "https://www.linkedin.com/in/jonathan-ramiro-vargas-suasnavas-a29752b5/",
     },
     {
       name: "Upwork",
       icon: BriefcaseBusiness,
-      href: "https://www.upwork.com/fl/jonathanvargas21",
+      href: "https://www.upwork.com/freelancers/~0190b3a7128497b077",
     },
     {
       name: "Instagram",
-      icon: Instagram,
+      icon: InstagramBrandIcon,
       href: "https://www.instagram.com/jona.ra/?hl=es-la",
     },
     {

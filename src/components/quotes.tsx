@@ -1,6 +1,5 @@
 "use client";
 
-import { useEffect } from "react";
 import { motion, useAnimation } from "framer-motion";
 import { Card, CardBody } from "@heroui/card";
 
@@ -35,9 +34,9 @@ export const Quotes = () => {
               <Card
                 key={quote.id}
                 className="max-w-96 min-h-48 p-6 flex flex-col bg-gray-800 rounded-xl shadow-lg 
-                  hover:backdrop-blur-lg hover:bg-opacity-70 hover:border-opacity-50 hover:shadow-xl"
+                  hover:backdrop-blur-lg hover:bg-gray-800/70 hover:shadow-xl"
               >
-                <CardBody className="flex-grow flex flex-col justify-between overflow-visible">
+                <CardBody className="grow flex flex-col justify-between overflow-visible">
                   <p className="text-gray-300 italic text-lg leading-relaxed break-words whitespace-normal text-center">
                     {quote.text}
                   </p>
